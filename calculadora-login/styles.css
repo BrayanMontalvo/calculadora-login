@@ -1,0 +1,194 @@
+/*quitamos los margenes por defecto*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*fondo oscuro y todo centrado e la pantllas*/
+body{
+    min-height: 100vh;
+    display: grid;
+    place-items: center ;
+    background: #1e1e2f;
+    font-family: Arial, Helvetica, sans-serif;
+    color:#fff  ;
+}
+
+/* LOGIN */
+
+.login{
+    width: min(90%, 360px);
+    background: #2b2b40;
+    padding: 35px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/*titulo centrado*/
+.login h1{
+    text-align: center;
+    font-size: 28px;
+}
+
+/*texto gris debadjo del titulo*/
+.subtitulo {
+    text-align: center;
+    color: #a0a0b8;
+    margin: 8px 0 25px;
+}
+
+/*el formulario en la columna: un elemento debajo de otro*/
+#formlogin{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* texto usuario y contraseña*/
+label{
+    font-size: 14px;
+    color: #c8c8dc;
+}
+#formlogin input{
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border: 2px solid #3d3d5c;
+    border-radius: 10px;
+    background: #1a1a2a;
+    color: #fff;
+    font-size: 16px;
+    outline: none;
+}
+
+/*cuando haces clic en una cajita, el borde se pone naranja*/
+#formlogin input:focus {
+    border-color: #ff9500;
+}
+
+/*mensaje de error  en rojo*/
+.error{
+    color: #ff5c5c;
+    font-size: 14px;
+    min-height: 18px;
+}
+
+/*boton ingrear naranja*/
+.btn-ingresar {
+margin-top: 5px;
+padding: 14px;
+border: none;
+border-radius: 10px;
+background: #ff9500;
+color: #fff;
+font-size: 18px;
+font-weight: bold;
+cursor: pointer;
+}
+
+/*al pasar el mouse se aclara*/
+.btn-ingresar:hover {
+    filter: brightness(1.15);
+}
+
+
+
+/*CALCULADORA*/
+.calculadora {
+    width: min(90%, 320px);
+    background: #2b2b40;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/*barra de arriba: saludo a la izquierda, boton ala derecha*/
+.barra-usuario {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #c8c8dc;
+}
+
+/*nombre del usuario en naranja*/
+.barra-usuario b{
+    color: #ff9500;
+    
+}
+
+/*boton cerrar cesion: chico, con borde rojo*/
+.btn-salir {
+    padding: 6px 12px;
+    border: 1px solid #ff5c5c;
+    border-radius: 8px;
+    background: none;
+    color: #ff5c5c;
+    font-size: 13px;
+    cursor: pointer; 
+}
+
+/*al pasar el mouse se rellena de rojo*/
+.btn-salir:hover {
+    background: #ff5c5c;
+    color: #fff;
+}
+
+/*pantalla: texto grande alineado a la derecha*/
+.pantalla {
+    width: 100%;
+    height: 80px;
+    margin-bottom: 20px;
+    padding: 0 15px;
+    border: none;
+    border-radius: 10px;
+    background: #1a1a2a;
+    color: #fff;
+    font-size: 40px;
+    text-align: right;
+}
+
+/*grid de 4 columnas iguales*/
+.botones {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+/*estilo d todos los botones*/
+.btn {
+    height: 60px;
+    border: none;
+    border-radius: 12px;
+    background: #3d3d5c;
+    color: #fff;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/*efecto al pasar el mouse y al hacer clic*/
+.btn:hover {
+    filter: brightness(1.3);
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+/*colores por tipo de boton*/
+.especial {background: #6b6b8a;}
+.operador{background: #ff9500;}
+.igual{background: #34c759;}
+
+/*el cero ocupa 2 columns*/
+.cero {
+    grid-column: span 2;
+}
+/*operacion anterior*/
+.anterior{
+    min-height: 22px;
+    padding: 0 15px;
+    text-align: right;
+    font-size: 16px;
+    color: #a0a0b8;
+}
